@@ -1,0 +1,368 @@
+{
+  "warning": "Exploratory: cases may overlap the model's training data",
+  "cases": [
+    {
+      "case": "BRATS_457",
+      "regions": {
+        "TC": {
+          "dice": 0.8330853912526034,
+          "label_voxels": 3265,
+          "predicted_voxels": 3457,
+          "recall": 0.8575803981623277,
+          "precision": 0.8099508244142319,
+          "errors_within_2_voxels_of_label_surface": 1.0,
+          "max_probability": 0.9999999971433615
+        },
+        "WT": {
+          "dice": 0.8966658424786503,
+          "label_voxels": 73791,
+          "predicted_voxels": 83940,
+          "recall": 0.9583282514127739,
+          "precision": 0.8424588992137241,
+          "errors_within_2_voxels_of_label_surface": 0.8654518682127738,
+          "max_probability": 0.9999999999686573
+        },
+        "ET": {
+          "dice": 0.8318812520167796,
+          "label_voxels": 3218,
+          "predicted_voxels": 2980,
+          "recall": 0.8011187072715973,
+          "precision": 0.8651006711409396,
+          "errors_within_2_voxels_of_label_surface": 1.0,
+          "max_probability": 0.9999999863557181
+        }
+      },
+      "runtime_s": 1.8263569999835454,
+      "warmup_s": 3.5670555410033558,
+      "peak_memory_gb": 6.16504080593586,
+      "where_each_label_went": {
+        "edema": {
+          "background": 0.043,
+          "edema": 0.951,
+          "non_enhancing": 0.004,
+          "enhancing": 0.002
+        },
+        "non_enhancing": {
+          "background": 0.0,
+          "edema": 0.043,
+          "non_enhancing": 0.0,
+          "enhancing": 0.957
+        },
+        "enhancing": {
+          "background": 0.009,
+          "edema": 0.132,
+          "non_enhancing": 0.058,
+          "enhancing": 0.801
+        }
+      },
+      "failures": []
+    },
+    {
+      "case": "BRATS_047",
+      "regions": {
+        "TC": {
+          "dice": 0.7132443732509522,
+          "label_voxels": 79523,
+          "predicted_voxels": 130234,
+          "recall": 0.9406586773637815,
+          "precision": 0.5743814979191302,
+          "errors_within_2_voxels_of_label_surface": 0.6915493191906765,
+          "max_probability": 0.9999999844054912
+        },
+        "WT": {
+          "dice": 0.8956766364160693,
+          "label_voxels": 156633,
+          "predicted_voxels": 183195,
+          "recall": 0.9716215612291151,
+          "precision": 0.8307431971396599,
+          "errors_within_2_voxels_of_label_surface": 0.8109556583549589,
+          "max_probability": 0.9999999727384755
+        },
+        "ET": {
+          "dice": 0.6477178384529995,
+          "label_voxels": 36385,
+          "predicted_voxels": 70816,
+          "recall": 0.954184416655215,
+          "precision": 0.4902564392227745,
+          "errors_within_2_voxels_of_label_surface": 0.6076790679200318,
+          "max_probability": 0.9999999122493032
+        }
+      },
+      "runtime_s": 1.8488471250166185,
+      "warmup_s": 3.4363449160009623,
+      "peak_memory_gb": 6.124452382326126,
+      "where_each_label_went": {
+        "edema": {
+          "background": 0.055,
+          "edema": 0.424,
+          "non_enhancing": 0.316,
+          "enhancing": 0.205
+        },
+        "non_enhancing": {
+          "background": 0.005,
+          "edema": 0.101,
+          "non_enhancing": 0.516,
+          "enhancing": 0.378
+        },
+        "enhancing": {
+          "background": 0.0,
+          "edema": 0.003,
+          "non_enhancing": 0.042,
+          "enhancing": 0.954
+        }
+      },
+      "failures": [
+        "ET"
+      ]
+    },
+    {
+      "case": "BRATS_023",
+      "regions": {
+        "TC": {
+          "dice": 0.5601335141337227,
+          "label_voxels": 5522,
+          "predicted_voxels": 13652,
+          "recall": 0.9724737413980442,
+          "precision": 0.39334895985936125,
+          "errors_within_2_voxels_of_label_surface": 0.46514109556556793,
+          "max_probability": 0.9995847048203146
+        },
+        "WT": {
+          "dice": 0.8984652761317847,
+          "label_voxels": 64107,
+          "predicted_voxels": 70901,
+          "recall": 0.9460745316424104,
+          "precision": 0.8554181182211816,
+          "errors_within_2_voxels_of_label_surface": 0.8722643711701197,
+          "max_probability": 0.999999230391437
+        },
+        "ET": {
+          "dice": 0.0,
+          "label_voxels": 0,
+          "predicted_voxels": 626,
+          "recall": null,
+          "precision": 0.0,
+          "errors_within_2_voxels_of_label_surface": null,
+          "max_probability": 0.9978325101829388
+        }
+      },
+      "runtime_s": 1.8385184590006247,
+      "warmup_s": 2.1966991249937564,
+      "peak_memory_gb": 6.14434988796711,
+      "where_each_label_went": {
+        "edema": {
+          "background": 0.059,
+          "edema": 0.8,
+          "non_enhancing": 0.134,
+          "enhancing": 0.007
+        },
+        "non_enhancing": {
+          "background": 0.0,
+          "edema": 0.028,
+          "non_enhancing": 0.934,
+          "enhancing": 0.039
+        }
+      },
+      "failures": [
+        "TC",
+        "ET"
+      ]
+    },
+    {
+      "case": "BRATS_427",
+      "regions": {
+        "TC": {
+          "dice": 0.8649499679437758,
+          "label_voxels": 57508,
+          "predicted_voxels": 65713,
+          "recall": 0.9266536829658483,
+          "precision": 0.8109506490344376,
+          "errors_within_2_voxels_of_label_surface": 0.9320353344149991,
+          "max_probability": 0.9999985024866725
+        },
+        "WT": {
+          "dice": 0.9226219312971079,
+          "label_voxels": 169918,
+          "predicted_voxels": 185118,
+          "recall": 0.9638884638472675,
+          "precision": 0.8847437850452144,
+          "errors_within_2_voxels_of_label_surface": 0.9732090856144437,
+          "max_probability": 0.9999929268234216
+        },
+        "ET": {
+          "dice": 0.7267552182163188,
+          "label_voxels": 47182,
+          "predicted_voxels": 32922,
+          "recall": 0.616930185240134,
+          "precision": 0.8841504161351073,
+          "errors_within_2_voxels_of_label_surface": 0.9764254385964912,
+          "max_probability": 0.999991830919766
+        }
+      },
+      "runtime_s": 1.855754958000034,
+      "warmup_s": 2.142349458008539,
+      "peak_memory_gb": 6.16176014393568,
+      "where_each_label_went": {
+        "edema": {
+          "background": 0.039,
+          "edema": 0.886,
+          "non_enhancing": 0.059,
+          "enhancing": 0.016
+        },
+        "non_enhancing": {
+          "background": 0.016,
+          "edema": 0.036,
+          "non_enhancing": 0.83,
+          "enhancing": 0.118
+        },
+        "enhancing": {
+          "background": 0.033,
+          "edema": 0.044,
+          "non_enhancing": 0.305,
+          "enhancing": 0.617
+        }
+      },
+      "failures": []
+    },
+    {
+      "case": "BRATS_024",
+      "regions": {
+        "TC": {
+          "dice": 0.8698959615169483,
+          "label_voxels": 4487,
+          "predicted_voxels": 4452,
+          "recall": 0.8665032315578337,
+          "precision": 0.8733153638814016,
+          "errors_within_2_voxels_of_label_surface": 1.0,
+          "max_probability": 0.9999999518071389
+        },
+        "WT": {
+          "dice": 0.8533172254102487,
+          "label_voxels": 30440,
+          "predicted_voxels": 39091,
+          "recall": 0.9745729303547963,
+          "precision": 0.7588959095443965,
+          "errors_within_2_voxels_of_label_surface": 0.8660653005196588,
+          "max_probability": 0.9999999847289482
+        },
+        "ET": {
+          "dice": 0.0,
+          "label_voxels": 0,
+          "predicted_voxels": 3418,
+          "recall": null,
+          "precision": 0.0,
+          "errors_within_2_voxels_of_label_surface": null,
+          "max_probability": 0.9999991185142442
+        }
+      },
+      "runtime_s": 1.8501629999955185,
+      "warmup_s": 2.186741665995214,
+      "peak_memory_gb": 6.10374616086483,
+      "where_each_label_went": {
+        "edema": {
+          "background": 0.03,
+          "edema": 0.958,
+          "non_enhancing": 0.01,
+          "enhancing": 0.003
+        },
+        "non_enhancing": {
+          "background": 0.001,
+          "edema": 0.132,
+          "non_enhancing": 0.159,
+          "enhancing": 0.707
+        }
+      },
+      "failures": [
+        "ET"
+      ]
+    },
+    {
+      "case": "BRATS_273",
+      "regions": {
+        "TC": {
+          "dice": 0.8705053852526926,
+          "label_voxels": 27058,
+          "predicted_voxels": 21222,
+          "recall": 0.7766279843299578,
+          "precision": 0.9901988502497409,
+          "errors_within_2_voxels_of_label_surface": 0.982085732565579,
+          "max_probability": 0.9999997583398106
+        },
+        "WT": {
+          "dice": 0.8629081262134484,
+          "label_voxels": 75567,
+          "predicted_voxels": 59379,
+          "recall": 0.7704818240766472,
+          "precision": 0.980531837855134,
+          "errors_within_2_voxels_of_label_surface": 0.9669189189189189,
+          "max_probability": 0.9999999998337845
+        },
+        "ET": {
+          "dice": 0.8988308538748326,
+          "label_voxels": 14289,
+          "predicted_voxels": 13338,
+          "recall": 0.8689201483658758,
+          "precision": 0.9308741940320888,
+          "errors_within_2_voxels_of_label_surface": 1.0,
+          "max_probability": 0.9999812402394505
+        }
+      },
+      "runtime_s": 1.8286944999999832,
+      "warmup_s": 2.1524424999952316,
+      "peak_memory_gb": 6.122468739748001,
+      "where_each_label_went": {
+        "edema": {
+          "background": 0.34,
+          "edema": 0.656,
+          "non_enhancing": 0.002,
+          "enhancing": 0.002
+        },
+        "non_enhancing": {
+          "background": 0.06,
+          "edema": 0.348,
+          "non_enhancing": 0.529,
+          "enhancing": 0.063
+        },
+        "enhancing": {
+          "background": 0.007,
+          "edema": 0.047,
+          "non_enhancing": 0.078,
+          "enhancing": 0.869
+        }
+      },
+      "failures": []
+    }
+  ],
+  "summary": {
+    "TC": {
+      "mean": 0.7853024322251159,
+      "sd": 0.12564708915030057,
+      "n": 6
+    },
+    "WT": {
+      "mean": 0.8882758396578848,
+      "sd": 0.025590108096872233,
+      "n": 6
+    },
+    "ET": {
+      "mean": 0.5175308604268217,
+      "sd": 0.41002578402448836,
+      "n": 6
+    },
+    "ET_only_cases_with_enhancing_label": {
+      "mean": 0.7762962906402326,
+      "sd": 0.11119224094948126,
+      "n": 4
+    },
+    "runtime_s": {
+      "mean": 1.8413891736660541,
+      "sd": 0.012118901056918195,
+      "n": 6
+    },
+    "peak_memory_gb": {
+      "mean": 6.1369696867962675,
+      "sd": 0.024198284716335134,
+      "n": 6
+    }
+  }
+}

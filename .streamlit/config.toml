@@ -1,0 +1,20 @@
+[server]
+address = "localhost"          # only reachable from this Mac
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"         # hides the Deploy button
+
+[theme]
+headingFontSizes = ["1.75rem", "1.35rem", "1.1rem"]
+base = "dark"
+primaryColor = "#338ced"
+backgroundColor = "#0f1113"
+secondaryBackgroundColor = "#191919"
+textColor = "#efefef"
+borderColor = "#303030"
+font = "system-ui, -apple-system, 'Segoe UI', sans-serif"
+baseRadius = "6px"
+headingFontWeights = [650, 600, 600]

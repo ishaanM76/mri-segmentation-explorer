@@ -1,0 +1,62 @@
+{
+  "BRATS_047": {
+    "image": {
+      "offset": 4213302272,
+      "size": 9679471,
+      "sha256": "4219579e8ca9492ad02964b0537b0fcb95624da67c3864b0a124f4694e9193c9"
+    },
+    "label": {
+      "offset": 7606582784,
+      "size": 44135,
+      "sha256": "1ed05bbf5c44985d6e8070c74ebecb5ba8d325f45ef70c77dc0466cd95452647"
+    }
+  },
+  "BRATS_023": {
+    "image": {
+      "offset": 633278464,
+      "size": 10693216,
+      "sha256": "95e48bee9a5da7fa202c213b5830f1af74a480e139b36d2f4c3216ece931d629"
+    },
+    "label": {
+      "offset": 7595630080,
+      "size": 18112,
+      "sha256": "8c4f38d5dbc3296001272929792b74e2aa65b7e609845b83118299af8e16a85c"
+    }
+  },
+  "BRATS_427": {
+    "image": {
+      "offset": 2943958528,
+      "size": 9454866,
+      "sha256": "6bf24b007f0300cc7f8f684121b079b9f6be920a84a988a6ae884b5fa36d7cad"
+    },
+    "label": {
+      "offset": 7602715136,
+      "size": 40384,
+      "sha256": "f951ec4a7d85058b7821aa0a0b5becf0b6f919395b70189cb4b8b317ffc13763"
+    }
+  },
+  "BRATS_024": {
+    "image": {
+      "offset": 4243078656,
+      "size": 10443875,
+      "sha256": "e1d8fb03ee3806d9952f85536e8fc0773259dc1cc52ef686a94430465f99cd91"
+    },
+    "label": {
+      "offset": 7606705664,
+      "size": 14327,
+      "sha256": "7b7e6910adad5e7116eb00a1bd700e2a735707eabde4b55a9509608cd0f96f84"
+    }
+  },
+  "BRATS_273": {
+    "image": {
+      "offset": 2063871488,
+      "size": 7659359,
+      "sha256": "a5dc0f6003f08aa2f9a6417abc52cecf5ea80daec7eaec4ec67a22f1a5170d53"
+    },
+    "label": {
+      "offset": 7599959552,
+      "size": 27440,
+      "sha256": "3a6f58ef734822bfbfe162f2ac0a1106937a13cfac84c98729a9c8a731c13a44"
+    }
+  }
+}

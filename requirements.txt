@@ -1,0 +1,13 @@
+# Direct dependencies. Exact versions of everything are in requirements.lock.
+# torch stays at 2.15.0: MONAI 1.6.2 fails to import on 2.16.0 (torch.jit.interface was
+# removed; fix pending in https://github.com/Project-MONAI/MONAI/pull/9420).
+torch==2.15.0
+monai==1.6.2
+numpy==2.6.0
+nibabel==5.5.0
+matplotlib==3.11.2
+pytest==9.2.0
+streamlit==1.69.0
+altair==6.4.0
+pandas==3.1.2
+pillow==13.0.0

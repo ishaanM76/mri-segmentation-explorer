@@ -1,0 +1,20 @@
+{
+  "device": "cpu",
+  "torch": "2.15.0",
+  "macos": "26.5.1",
+  "dtype": "float32",
+  "cpu_threads": 4,
+  "warmup_s": 15.30978400001186,
+  "runs_s": [
+    15.165973291994305,
+    15.837841042026412,
+    15.420102374977432
+  ],
+  "median_s": 15.420102374977432,
+  "footprint_before_inference_gb": 0.6454785019159317,
+  "peak_footprint_gb": 9.396049402654171,
+  "max_rss_gb": 8.140594482421875,
+  "mps_driver_peak_gb": null,
+  "max_logit_diff_between_repeats": 0.0,
+  "finite": true
+}

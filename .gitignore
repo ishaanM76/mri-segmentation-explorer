@@ -1,0 +1,29 @@
+# Local environments and tools (created by scripts/setup.sh)
+.venv/
+.tools/
+
+# Downloads (scripts/fetch_data.sh, select_cases.py and fetch_cases.py)
+data/raw/
+models/**/*.pt
+
+# Saved predictions, about 100 MB each. The small JSON results and figures in outputs/ are kept.
+*.npy
+
+# Scans must never be committed by accident
+*.nii
+*.nii.gz
+*.dcm
+
+# Caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets and personal settings
+.env
+.env.*
+.streamlit/secrets.toml
+.claude/
+.vscode/
+.idea/
+.DS_Store

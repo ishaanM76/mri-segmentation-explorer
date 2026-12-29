@@ -1,0 +1,21 @@
+{
+  "case": "BRATS_024",
+  "device": "mps",
+  "torch": "2.15.0",
+  "macos": "26.5.1",
+  "dtype": "float32",
+  "cpu_threads": 4,
+  "warmup_s": 2.186741665995214,
+  "runs_s": [
+    1.8559090420021676,
+    1.8501629999955185,
+    1.8336029580095783
+  ],
+  "median_s": 1.8501629999955185,
+  "footprint_before_inference_gb": 0.6507581323385239,
+  "peak_footprint_gb": 6.10374616086483,
+  "max_rss_gb": 1.038604736328125,
+  "mps_driver_peak_gb": 5.2997283935546875,
+  "max_logit_diff_between_repeats": 0.0,
+  "finite": true
+}

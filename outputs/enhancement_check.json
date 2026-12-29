@@ -1,0 +1,200 @@
+{
+ "BRATS_457": {
+  "true_et_found": {
+   "n": 2578,
+   "T1gd": 2.18,
+   "T1w": 3.26,
+   "difference": -1.08
+  },
+  "true_et_missed": {
+   "n": 640,
+   "T1gd": 0.46,
+   "T1w": 1.35,
+   "difference": -0.89
+  },
+  "false_et_in_non_enh": {
+   "n": 45,
+   "T1gd": 1.45,
+   "T1w": 5.03,
+   "difference": -3.57
+  },
+  "false_et_in_edema": {
+   "n": 145,
+   "T1gd": 0.66,
+   "T1w": 1.84,
+   "difference": -1.18
+  },
+  "normal_brain": {
+   "n": 1443990,
+   "T1gd": 0.0,
+   "T1w": -0.02,
+   "difference": 0.02
+  }
+ },
+ "BRATS_047": {
+  "true_et_found": {
+   "n": 34718,
+   "T1gd": 3.0,
+   "T1w": -0.03,
+   "difference": 3.03
+  },
+  "true_et_missed": {
+   "n": 1667,
+   "T1gd": 0.65,
+   "T1w": 0.12,
+   "difference": 0.53
+  },
+  "false_et_in_non_enh": {
+   "n": 16297,
+   "T1gd": 1.59,
+   "T1w": 0.15,
+   "difference": 1.44
+  },
+  "false_et_in_edema": {
+   "n": 15777,
+   "T1gd": 1.3,
+   "T1w": 0.38,
+   "difference": 0.91
+  },
+  "non_enh_correctly_not_et": {
+   "n": 26841,
+   "T1gd": -0.26,
+   "T1w": -0.16,
+   "difference": -0.1
+  },
+  "normal_brain": {
+   "n": 1177109,
+   "T1gd": -0.13,
+   "T1w": -0.01,
+   "difference": -0.12
+  }
+ },
+ "BRATS_023": {
+  "false_et_in_non_enh": {
+   "n": 215,
+   "T1gd": 0.62,
+   "T1w": 0.93,
+   "difference": -0.32
+  },
+  "false_et_in_edema": {
+   "n": 411,
+   "T1gd": 0.7,
+   "T1w": 0.13,
+   "difference": 0.57
+  },
+  "non_enh_correctly_not_et": {
+   "n": 5307,
+   "T1gd": -0.45,
+   "T1w": 0.13,
+   "difference": -0.59
+  },
+  "normal_brain": {
+   "n": 1510787,
+   "T1gd": 0.01,
+   "T1w": -0.02,
+   "difference": 0.03
+  }
+ },
+ "BRATS_427": {
+  "true_et_found": {
+   "n": 29108,
+   "T1gd": 2.76,
+   "T1w": 2.04,
+   "difference": 0.72
+  },
+  "true_et_missed": {
+   "n": 18074,
+   "T1gd": 0.92,
+   "T1w": 0.95,
+   "difference": -0.03
+  },
+  "false_et_in_non_enh": {
+   "n": 1216,
+   "T1gd": 1.78,
+   "T1w": 0.93,
+   "difference": 0.85
+  },
+  "false_et_in_edema": {
+   "n": 1801,
+   "T1gd": 1.38,
+   "T1w": 0.69,
+   "difference": 0.69
+  },
+  "non_enh_correctly_not_et": {
+   "n": 9110,
+   "T1gd": 0.14,
+   "T1w": 0.43,
+   "difference": -0.29
+  },
+  "normal_brain": {
+   "n": 1360243,
+   "T1gd": -0.1,
+   "T1w": -0.11,
+   "difference": 0.0
+  }
+ },
+ "BRATS_024": {
+  "false_et_in_non_enh": {
+   "n": 3174,
+   "T1gd": 1.03,
+   "T1w": 0.37,
+   "difference": 0.65
+  },
+  "false_et_in_edema": {
+   "n": 78,
+   "T1gd": 0.93,
+   "T1w": 0.48,
+   "difference": 0.45
+  },
+  "non_enh_correctly_not_et": {
+   "n": 1313,
+   "T1gd": 0.14,
+   "T1w": 0.37,
+   "difference": -0.23
+  },
+  "normal_brain": {
+   "n": 1391288,
+   "T1gd": 0.02,
+   "T1w": 0.01,
+   "difference": 0.01
+  }
+ },
+ "BRATS_273": {
+  "true_et_found": {
+   "n": 12416,
+   "T1gd": 1.37,
+   "T1w": -0.3,
+   "difference": 1.67
+  },
+  "true_et_missed": {
+   "n": 1873,
+   "T1gd": 0.37,
+   "T1w": -0.2,
+   "difference": 0.57
+  },
+  "false_et_in_non_enh": {
+   "n": 805,
+   "T1gd": 0.42,
+   "T1w": -0.1,
+   "difference": 0.53
+  },
+  "false_et_in_edema": {
+   "n": 117,
+   "T1gd": 0.31,
+   "T1w": -0.05,
+   "difference": 0.36
+  },
+  "non_enh_correctly_not_et": {
+   "n": 11964,
+   "T1gd": -0.28,
+   "T1w": -0.11,
+   "difference": -0.17
+  },
+  "normal_brain": {
+   "n": 1306050,
+   "T1gd": 0.0,
+   "T1w": 0.0,
+   "difference": 0.0
+  }
+ }
+}

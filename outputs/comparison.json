@@ -1,0 +1,67 @@
+{
+  "tolerances": {
+    "max_prob_diff": 0.01,
+    "mean_prob_diff": 0.0001,
+    "min_region_dice": 0.999
+  },
+  "cpu_vs_mps": {
+    "max_prob_diff": 0.0001310200823275709,
+    "mean_prob_diff": 4.176355942802198e-08,
+    "p99_9_prob_diff": 9.103146616685676e-06,
+    "region_dice": {
+      "TC": 1.0,
+      "WT": 1.0,
+      "ET": 1.0
+    },
+    "voxels_changed_class": {
+      "TC": 0,
+      "WT": 0,
+      "ET": 0
+    },
+    "furthest_changed_voxel_from_threshold": 0.0,
+    "pass": true
+  },
+  "slab_cpu_vs_standard_cpu": {
+    "max_prob_diff": 0.0,
+    "mean_prob_diff": 0.0,
+    "p99_9_prob_diff": 0.0,
+    "region_dice": {
+      "TC": 1.0,
+      "WT": 1.0,
+      "ET": 1.0
+    },
+    "voxels_changed_class": {
+      "TC": 0,
+      "WT": 0,
+      "ET": 0
+    },
+    "furthest_changed_voxel_from_threshold": 0.0,
+    "pass": true
+  },
+  "dice_vs_label_one_case_not_validation": {
+    "cpu": {
+      "TC": 0.8331,
+      "WT": 0.8967,
+      "ET": 0.8319
+    },
+    "mps": {
+      "TC": 0.8331,
+      "WT": 0.8967,
+      "ET": 0.8319
+    }
+  },
+  "voxels": {
+    "TC": {
+      "label": 3265,
+      "predicted": 3457
+    },
+    "WT": {
+      "label": 73791,
+      "predicted": 83940
+    },
+    "ET": {
+      "label": 3218,
+      "predicted": 2980
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "rule": "Choose five varied cases using ONLY the expert labels, never model output.\n\nRule (fixed before any prediction was made). Cases are taken in this order, each time\npicking the unused case closest to the target; ties go to the earlier case in dataset.json.\n  1. large_non_enhancing  90th percentile of non-enhancing volume\n  2. no_enhancing         no enhancing voxels; closest to that group's median core volume\n  3. large_enhancing      90th percentile of enhancing volume\n  4. small_tumor          10th percentile of whole-tumor volume\n  5. typical              closest to the median of all three label volumes (log scale)\nPercentiles, not extremes, are used so cases are varied but not freak outliers.\n\nDownloads the label section of the archive (about 15 MB) and writes data/case_selection.json.\n",
+  "dataset": {
+    "cases": 484,
+    "without_enhancing": 12,
+    "median": {
+      "edema": 54187.0,
+      "non_enhancing": 11698.0,
+      "enhancing": 14921.5,
+      "whole_tumor": 94221.5
+    }
+  },
+  "selected": [
+    {
+      "case": "BRATS_047",
+      "edema": 77110,
+      "non_enhancing": 43138,
+      "enhancing": 36385,
+      "label_offset": 7606582784,
+      "label_size": 44135,
+      "reason": "large_non_enhancing",
+      "whole_tumor": 156633,
+      "non_enhancing_percentile": 90,
+      "enhancing_percentile": 83,
+      "whole_tumor_percentile": 79
+    },
+    {
+      "case": "BRATS_023",
+      "edema": 58585,
+      "non_enhancing": 5522,
+      "enhancing": 0,
+      "label_offset": 7595630080,
+      "label_size": 18112,
+      "reason": "no_enhancing",
+      "whole_tumor": 64107,
+      "non_enhancing_percentile": 25,
+      "enhancing_percentile": 0,
+      "whole_tumor_percentile": 30
+    },
+    {
+      "case": "BRATS_427",
+      "edema": 112410,
+      "non_enhancing": 10326,
+      "enhancing": 47182,
+      "label_offset": 7602715136,
+      "label_size": 40384,
+      "reason": "large_enhancing",
+      "whole_tumor": 169918,
+      "non_enhancing_percentile": 45,
+      "enhancing_percentile": 90,
+      "whole_tumor_percentile": 85
+    },
+    {
+      "case": "BRATS_024",
+      "edema": 25953,
+      "non_enhancing": 4487,
+      "enhancing": 0,
+      "label_offset": 7606705664,
+      "label_size": 14327,
+      "reason": "small_tumor",
+      "whole_tumor": 30440,
+      "non_enhancing_percentile": 21,
+      "enhancing_percentile": 0,
+      "whole_tumor_percentile": 10
+    },
+    {
+      "case": "BRATS_273",
+      "edema": 48509,
+      "non_enhancing": 12769,
+      "enhancing": 14289,
+      "label_offset": 7599959552,
+      "label_size": 27440,
+      "reason": "typical",
+      "whole_tumor": 75567,
+      "non_enhancing_percentile": 53,
+      "enhancing_percentile": 49,
+      "whole_tumor_percentile": 37
+    }
+  ]
+}
